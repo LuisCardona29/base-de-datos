@@ -1,0 +1,13 @@
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+# Python/venv (por si acaso)
+__pycache__/
+.env
+.venv/
+# Backups locales
+*.zip
+*.tar
+*.tar.gz
